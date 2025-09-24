@@ -3,7 +3,8 @@ This repository contains an analysis of the effects of COVID-19 on trade trends 
 
 # :man_student:Dashboard::electron:
 
-![Overall Trade Trend](https://github.com/farhansadeed/Python-COVID-19-Trade-Impact-Data-Analysis/blob/main/overall_trade_trend.png)
+![Overall Trade Trend](<img width="2800" height="1400" alt="image" src="https://github.com/user-attachments/assets/449e5bfe-cdfb-4627-aa47-cc76eaf2c7b7" />
+)
                                                    Fig 1: Overall Trade Trend
 
 ![Exports vs. Imports](https://github.com/farhansadeed/Python-COVID-19-Trade-Impact-Data-Analysis/blob/main/exports_vs_imports.png)
