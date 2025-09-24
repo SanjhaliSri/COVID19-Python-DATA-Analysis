@@ -3,20 +3,20 @@ This repository contains an analysis of the effects of COVID-19 on trade trends 
 
 # :man_student:Dashboard::electron:
 
-![Overall Trade Trend]( <img width="2800" height="1400" alt="image" src="https://github.com/user-attachments/assets/ede5a63e-b58c-4101-9d86-2f6a275455e8" />
+Overall Trade Trend( <img width="2800" height="1400" alt="image" src="https://github.com/user-attachments/assets/ede5a63e-b58c-4101-9d86-2f6a275455e8" />
 
 )
                                                    Fig 1: Overall Trade Trend
 
-![Exports vs. Imports](<img width="2800" height="1400" alt="image" src="https://github.com/user-attachments/assets/61d8f502-4bbd-4217-924f-fcc3ae39ed3d" />
+Exports vs. Imports( <img width="2800" height="1400" alt="image" src="https://github.com/user-attachments/assets/61d8f502-4bbd-4217-924f-fcc3ae39ed3d" />
 )
                                                    Fig 2: Exports vs. Imports             
 
-![Top Commodities Affected](<img width="2800" height="2800" alt="image" src="https://github.com/user-attachments/assets/3c2792b9-5c67-4bd0-929c-8bd7ce0197e2" />
+Top Commodities Affected( <img width="2800" height="2800" alt="image" src="https://github.com/user-attachments/assets/3c2792b9-5c67-4bd0-929c-8bd7ce0197e2" />
 )
                                                    Fig 3: Top Commodities Affected          
 
-![Transport Mode Analysis](<img width="2800" height="2800" alt="image" src="https://github.com/user-attachments/assets/3e1217e3-a07c-4e8b-a52f-d7e69cc4acf3" />
+Transport Mode Analysis( <img width="2800" height="2800" alt="image" src="https://github.com/user-attachments/assets/3e1217e3-a07c-4e8b-a52f-d7e69cc4acf3" />
 )
                                                    Fig 4: Transport Mode Analysis  
 
